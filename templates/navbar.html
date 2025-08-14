@@ -1,0 +1,19 @@
+{% load static%}
+<nav>
+    <div class=" bg-green-500 p-3 text-white font-bold 
+    flex justify-between">
+        <a href="{% url 'home' %}" class="text-3xl">AI blog generator</a>
+        <div class="">
+
+            <a href="">Welcome {{user.username }}</a>
+
+            {% if user.is_authenticated %}
+
+            <a href="{% url 'logout' %}" class="">logout</a>
+            {% else %}
+            <a href="{% url 'login' %}" class="">login</a>
+            {% endif %}
+        </div>
+
+    </div>
+</nav>

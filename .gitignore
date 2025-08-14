@@ -1,0 +1,16 @@
+#ignore environment variables
+.env
+
+#python cachefiles
+__pycache__/
+*.pyc
+
+
+#django migrations
+*/migrations/.*pyc
+*/migrations/.*py
+!*/migrations/__init__.py
+
+#os files
+.DS_store
+Thumbs.db

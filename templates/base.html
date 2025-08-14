@@ -1,0 +1,30 @@
+{% load static%}
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF8"/>
+        <meta name= "viewport", content="width=device-width, initial-scale=1.0"/>
+        <title>My blog generator</title>
+        <link rel="stylesheet" href="{% static 'bloggen/home.css' %}">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body class=" flex flex-col  bg-grey-100 font-sans">
+        {% include 'navbar.html'%}
+        {% block content %}
+        {% if messages %}
+        <div class="">
+            {% for message in messages %}
+            <p>{{message}} </p>
+            {% endfor %}
+
+        </div>
+
+
+        {% endif %}
+        
+        {% endblock%}
+        <footer class="text-center mt-5 text-black bg-green-100 container m-9 justify-center">
+            Powered by <a>Mitamita.M.E</a>
+        </footer>
+    </body>
+</html>

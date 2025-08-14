@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<!--main-->
+<div class="flex-grow mx-auto container px-4 mt-10 bg-green-100 rounded-xl">
+    <!--introduction-->
+    <div class="text-center">
+        <div class=" flex justify-center ">
+            <h2 class="font-semibold p-3 text-4xl text-center  ">Welcome to AI blog generator</h2>
+            <a href="{% url 'bloghistory' %}" class="border p-2 rounded-xl ms-50 pt-4 bg-green-400 border-green-200 font-semibold text-white">Blog History</a>
+        </div>
+        <p class="text-xl">Generate high-quality blog articles from YouTube videos using artificail intelligence.Just enter the link of the YouTube video and let the AI generate the blog.</p>
+    </div>
+    <br>
+    <!-- link input section-->
+    <div class="flex flex-col justify-center items-center">
+        <h1 class="text-xl font-semibold">Enter YouTube Video Link</h1>
+        
+        <div class="flex space-x-1 p-4">
+            <input type="link" id="YouTubeLink" name="YouTubeLink" placeholder="Enter The YouTube link....." class="placeholder:text-green-600 placeholder:italic flex-grow border-3 border-green-300 rounded-l-lg" >
+            <button id="generateblogbutton" class="bg-green-400 rounded-r-lg p-2 text-white font-semibold hover:bg-green-600 transition-colors">Generate</button>
+        </div>
+    </div>
+    
+    <!--loading icon area-->
+    <div style="display:none" id="loading-circle" class="load "></div>
+
+
+
+    <!--generated blog section-->
+    <section class="flex-grow ">
+        <h1 class="font-semibold text-center text-xl mb-4">Generated Blog </h1>
+        <div class="mt-3 space-y-3 text-gray-700" id="blogcontent" >
+            jaslfkjaklsjfhld
+            
+        </div>
+    </section>
+</div>
+<script src="{% static 'bloggen/generateblog.js' %}" ></script>
+
+{% endblock %}
